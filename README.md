@@ -1,4 +1,19 @@
-# MedXAI
+<div align="center">
+
+# 🩻 MedXAI
+
+**Evaluation & explainability pipelines for multi-label chest X-ray classification (NIH ChestX-ray14).**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![CheXNet](https://img.shields.io/badge/CheXNet-DenseNet121-0D1117?style=for-the-badge)
+![PYLON](https://img.shields.io/badge/PYLON-0D1117?style=for-the-badge)
+![XAI](https://img.shields.io/badge/XAI-Grad--CAM%20%C2%B7%20IG%20%C2%B7%20LRP-F59E0B?style=for-the-badge)
+![Dataset](https://img.shields.io/badge/Dataset-NIH%20ChestX--ray14-00629B?style=for-the-badge)
+
+</div>
+
+---
 
 **MedXAI** is a script-based collection for **evaluation + explainability (XAI)** on **multi-label chest X-ray classification** using the **NIH ChestX-ray14 (NIH14)** label set. It includes utilities to generate:
 
