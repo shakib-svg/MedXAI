@@ -314,10 +314,13 @@ def suppress_border(cam: np.ndarray, frac: float):
     bh = int(round(frac * h))
     bw = int(round(frac * w))
     out = cam.copy()
-    out[:bh, :] = 0
-    out[-bh:, :] = 0
-    out[:, :bw] = 0
-    out[:, -bw:] = 0
+    # a width of 0 must be skipped: out[-0:] selects the whole array
+    if bh > 0:
+        out[:bh, :] = 0
+        out[-bh:, :] = 0
+    if bw > 0:
+        out[:, :bw] = 0
+        out[:, -bw:] = 0
     return out
 
 
