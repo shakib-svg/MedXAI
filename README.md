@@ -16,8 +16,28 @@ Two model “tracks” are covered:
 
 ---
 
+## Results at a glance
+
+CheXNet explanations on three NIH ChestX-ray14 test images where the top prediction matches the label (hand-picked examples).
+
+| Finding | Grad-CAM | Integrated Gradients | LRP |
+|---|---|---|---|
+| Pneumothorax | <img src="chexnet_gradcam_fixed_random500_seed0/overlays/00010012_040__cam_Pneumothorax.png" width="220" alt="cam overlay, Pneumothorax"> | <img src="chexnet_ig_random500_seed0/overlays/00010012_040__ig_Pneumothorax.png" width="220" alt="ig overlay, Pneumothorax"> | <img src="chexnet_lrp_random500_seed0/overlays/00010012_040__lrp_Pneumothorax.png" width="220" alt="lrp overlay, Pneumothorax"> |
+| Mass | <img src="chexnet_gradcam_fixed_random500_seed0/overlays/00013659_000__cam_Mass.png" width="220" alt="cam overlay, Mass"> | <img src="chexnet_ig_random500_seed0/overlays/00013659_000__ig_Mass.png" width="220" alt="ig overlay, Mass"> | <img src="chexnet_lrp_random500_seed0/overlays/00013659_000__lrp_Mass.png" width="220" alt="lrp overlay, Mass"> |
+| Effusion | <img src="chexnet_gradcam_fixed_random500_seed0/overlays/00023283_009__cam_Effusion.png" width="220" alt="cam overlay, Effusion"> | <img src="chexnet_ig_random500_seed0/overlays/00023283_009__ig_Effusion.png" width="220" alt="ig overlay, Effusion"> | <img src="chexnet_lrp_random500_seed0/overlays/00023283_009__lrp_Effusion.png" width="220" alt="lrp overlay, Effusion"> |
+
+Metrics on a random sample of 500 test images (seed 0), from the committed `metrics.json` files:
+
+| Model | Macro AUROC | Macro mAP |
+|---|---|---|
+| CheXNet (DenseNet121) | 0.841 | 0.453 |
+| Pylon | 0.780 | 0.317 |
+
+---
+
 ## Table of contents
 
+- [Results at a glance](#results-at-a-glance)
 - [What’s inside](#whats-inside)
 - [Methods](#methods)
 - [Dataset expectations](#dataset-expectations)
@@ -32,7 +52,6 @@ Two model “tracks” are covered:
 - [Included example outputs](#included-example-outputs)
 - [Notes on metrics](#notes-on-metrics)
 - [Troubleshooting](#troubleshooting)
-- [License](#license)
 
 ---
 
